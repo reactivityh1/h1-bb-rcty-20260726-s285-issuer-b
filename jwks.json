@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "h1-bb-rcty-20260726-s285-shared-poison",
+      "n": "rLLhyLw1kit2ku9PJMoUUro-53NQjaY_VDTZ8XakiSq8boQ7leOS4HSNB8LiYt7hz6Xpq797H-Z6UeI0CTxBl9QzuRU1XZA1G1rX-2L5fwOaNK-umP6CfBXVOFiVeseVxnSl0bI1qYNC4hBB_BGfQgXOF8Q4DU1melOo3skJ6wI7lPQ2vVBkuZUfep4kq0LiMxPa-5jJNxOwC2_gmrEO5vpog01WA2GJCTKQUTGIjpDw9cMf2BIp9u32ci3bKZY6f55HOk0Ryrv9QL8hkYAbEFkCLSG_vzf_A_P8ZRPcAgL006PQoWo-9gLJoTgVK2Y0yd7liryul53wfaXyeM6hOQ",
+      "e": "AQAB"
+    }
+  ]
+}

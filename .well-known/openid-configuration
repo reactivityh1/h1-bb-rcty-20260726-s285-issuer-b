@@ -1,0 +1,13 @@
+{
+  "issuer": "https://reactivityh1.github.io/h1-bb-rcty-20260726-s285-issuer-b",
+  "jwks_uri": "https://reactivityh1.github.io/h1-bb-rcty-20260726-s285-issuer-b/jwks.json",
+  "response_types_supported": [
+    "id_token"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ]
+}
